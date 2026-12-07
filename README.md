@@ -19,7 +19,8 @@ A room monitoring and control prototype built with the **NUCLEO-F401RE (STM32F40
 
 Add your photos to an images/ folder and update the file names below.
 
-![Completed hardware setup](images/STM32.jpg)
+![Completed hardware setup](<img width="3120" height="4160" alt="STM32" src="https://github.com/user-attachments/assets/8dc4614f-710b-4f2e-92a8-a80c40dd404c" />
+)
 
 *Completed prototype.*
 
